@@ -188,6 +188,584 @@
       src="https://calendar.google.com/calendar/embed?height=600&wkst=1&ctz=Asia%2FSeoul&showPrint=0&showTz=0&showCalendars=0&src=bWFyaXlhMTIzNGtvQGdtYWlsLmNvbQ&src=a28uc291dGhfa29yZWEjaG9saWRheUBncm91cC52LmNhbGVuZGFyLmdvb2dsZS5jb20&color=%23795548&color=%230B8043"
       style="border:solid 1px #777" width="800" height="600" frameborder="0" scrolling="no"></iframe>
   </div>
+
+<!--
+  가평 야옹이네 — 공식 안내 페이지 블록 (2026-12-20 최종)
+  ────────────────────────────────────────────────────────────
+  사용법: 이 파일 전체를 기존 mariya1234ko.github.io 의 index.html 에서
+  예약 달력(iframe)을 감싼 <div class="container"> ... </div> 바로 아래,
+  </body> 바로 위에 그대로 붙여 넣으세요.
+  · 스타일은 모두 .yn- 으로 시작해 기존 페이지 스타일과 겹치지 않습니다.
+  · 맨 아래 JSON-LD 스크립트(application/ld+json)에 LodgingBusiness + FAQPage
+    구조화 데이터(스키마)가 들어 있습니다. 지우지 말고 그대로 두세요.
+  · 기존 달력 위 안내문에 있는 "최대 2인 추가 가능합니다" 는 이번에 확정된
+    최대 6명 기준으로 "최대 4인 추가 가능합니다(최대 6명)"로 고쳐 주세요.
+  · JSON-LD 의 image 는 구글 비즈니스 프로필 사진 주소를 임시로 넣었습니다.
+    페이지에 올릴 대표 사진 주소로 바꾸셔도 됩니다.
+-->
+<style>
+  .yn-wrap {
+    max-width: 720px;
+    margin: 24px auto 0;
+    color: #222;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.65;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  .yn-card {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 20px rgba(15, 30, 50, 0.06);
+  }
+  .yn-wrap h2 {
+    margin: 0 0 12px;
+    font-size: 1.25rem;
+    line-height: 1.45;
+    color: #0b84ff;
+  }
+  .yn-wrap h3 {
+    margin: 28px 0 10px;
+    padding-bottom: 6px;
+    font-size: 1.08rem;
+    line-height: 1.45;
+    color: #111;
+    border-bottom: 1px solid #e6ebf1;
+  }
+  .yn-wrap p {
+    margin: 8px 0;
+    line-height: 1.65;
+  }
+  .yn-wrap a {
+    color: #0366d6;
+  }
+  .yn-highlight {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background: linear-gradient(90deg, rgba(11, 132, 255, 0.08), rgba(11, 132, 255, 0.02));
+    font-weight: 600;
+  }
+  .yn-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+  }
+  .yn-table th,
+  .yn-table td {
+    border: 1px solid #e3e8ee;
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  .yn-table th {
+    width: 28%;
+    background: #f5f8fb;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .yn-list {
+    margin: 8px 0;
+    padding-left: 20px;
+  }
+  .yn-list li {
+    margin: 4px 0;
+  }
+  .yn-faq details {
+    margin: 8px 0;
+    padding: 10px 12px;
+    border: 1px solid #e3e8ee;
+    border-radius: 8px;
+    background: #ffffff;
+  }
+  .yn-faq summary {
+    cursor: pointer;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .yn-faq details p {
+    margin: 8px 0 0;
+  }
+  .yn-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 18px;
+    margin: 8px 0;
+    padding: 0;
+    list-style: none;
+  }
+  .yn-note {
+    color: #666;
+    font-size: 0.9rem;
+  }
+  @media (max-width: 560px) {
+    .yn-card {
+      padding: 16px;
+    }
+    .yn-table th {
+      width: 32%;
+      white-space: normal;
+    }
+  }
+</style>
+
+<section id="yaongine-info" class="yn-wrap" aria-labelledby="yn-title">
+  <div class="yn-card">
+    <h2 id="yn-title">가평 야옹이네 — 가평 한옥 독채 펜션 · 서울 근교 촌캉스 · 고양이 있는 펜션</h2>
+
+    <p>가평 야옹이네는 경기도 가평군 설악면 미사리로 267-124에 있는 전통 한옥 독채 민박입니다. 예약한 한 팀만 머무는 독채이고, 고양이 9마리가 사람들과 함께 살고 있습니다. 아궁이 불멍과 바베큐 세팅을 미리 신청할 수 있습니다. 가평 한옥 독채 펜션을 찾을 때, 고양이 있는 펜션을 찾을 때, 서울 근교에서 촌캉스를 즐기고 싶을 때 머무는 곳입니다.</p>
+
+    <p class="yn-highlight">예약 문의: <a href="sms:+821091261577">010-9126-1577</a> (문자·전화) — 예약 가능한 날짜와 요금은 이 페이지 위쪽의 예약 달력에서 확인하세요.</p>
+
+    <h3>한눈에 보는 기본 정보</h3>
+    <table class="yn-table">
+      <tbody>
+        <tr>
+          <th scope="row">이름</th>
+          <td>가평 야옹이네 (지도 표기: 가평설악야옹이네 / 야옹이네)</td>
+        </tr>
+        <tr>
+          <th scope="row">유형</th>
+          <td>전통 한옥 독채 민박 — 한 팀만 머무는 독채</td>
+        </tr>
+        <tr>
+          <th scope="row">주소</th>
+          <td>경기도 가평군 설악면 미사리로 267-124</td>
+        </tr>
+        <tr>
+          <th scope="row">전화·문자</th>
+          <td><a href="sms:+821091261577">010-9126-1577</a></td>
+        </tr>
+        <tr>
+          <th scope="row">체크인 / 체크아웃</th>
+          <td>오후 3시(15:00) / 오전 11시(11:00)</td>
+        </tr>
+        <tr>
+          <th scope="row">최대 인원</th>
+          <td>최대 6명 (기본 2인 기준)</td>
+        </tr>
+        <tr>
+          <th scope="row">요금</th>
+          <td>기본 2인 기준, 2인 초과 시 1인당 10,000원 추가 — 날짜별 요금은 이 페이지 위쪽의 예약 달력 참고</td>
+        </tr>
+        <tr>
+          <th scope="row">주차</th>
+          <td>무료 주차 가능</td>
+        </tr>
+        <tr>
+          <th scope="row">인터넷</th>
+          <td>무료 Wi-Fi</td>
+        </tr>
+        <tr>
+          <th scope="row">반려동물</th>
+          <td>고양이들이 있어 강아지 동반은 어렵습니다</td>
+        </tr>
+        <tr>
+          <th scope="row">예약</th>
+          <td>문자 010-9126-1577 · 예약 달력 https://mariya1234ko.github.io/ · 부킹닷컴 · 네이버 플레이스</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>가평 한옥 독채 펜션 — 한 팀만 머무는 조용한 독채</h3>
+    <ul class="yn-list">
+      <li>예약한 한 팀만 머무는 독채입니다. 다른 팀과 공간을 나눠 쓰지 않습니다.</li>
+      <li>전통 한옥에 온돌방이 있고, 아궁이가 있습니다.</li>
+      <li>사장님이 이 집에 함께 살면서 아궁이를 관리해 드립니다.</li>
+      <li>2020년 1월 30일 KBS 1TV 《한국의 밥상》 447회 '입 한가득 최고의 맛, 찜'의 가평 100년 아궁이 편에 사장님이 출연했습니다. 전체 영상은 유튜브 <a href="https://www.youtube.com/watch?v=OXVoyTK63SM" target="_blank" rel="noopener noreferrer">OXVoyTK63SM</a>의 38분 36초부터입니다.</li>
+    </ul>
+
+    <h3>고양이 있는 펜션 — 고양이 9마리와 함께</h3>
+    <ul class="yn-list">
+      <li>가평 야옹이네에는 고양이 9마리가 함께 살고 있습니다(2026년 12월 기준).</li>
+      <li>2026년 12월 14일 MBC 《생방송 오늘 아침》 별동별 코너에서 '지붕·나무 위까지 자유롭게 누비는 9마리 대가족! 쉴 틈 없이 활기찬 한옥집의 왁자지껄 일상'으로 소개되었습니다. <a href="https://youtu.be/_PdjkMr7u_U" target="_blank" rel="noopener noreferrer">영상 보기</a></li>
+      <li>고양이들이 있는 집이라 강아지 등 다른 반려동물 동반은 어렵습니다.</li>
+    </ul>
+
+    <h3>아궁이 불멍과 바베큐 (선택 사항)</h3>
+    <ul class="yn-list">
+      <li><strong>불멍 세트 20,000원</strong> — 장작, 마시멜로우 무제한, 오로라가 포함됩니다. 원하시면 미리 신청해 주세요.</li>
+      <li><strong>바베큐 세팅</strong> — 시간 무제한, 허브솔트 제공. 이용을 원하시면 미리 신청해 주세요. 요금은 신청하실 때 인원에 맞춰 안내해 드립니다.</li>
+      <li>바베큐와 불멍은 둘 다 선택 사항입니다.</li>
+    </ul>
+
+    <h3>서울 근교 촌캉스 — 오시는 길과 주변</h3>
+    <ul class="yn-list">
+      <li><strong>주소</strong>: 경기도 가평군 설악면 미사리로 267-124</li>
+      <li>설악IC를 나오시면 010-9126-1577로 전화해 주세요. 길을 자세히 알려 드립니다.</li>
+      <li><strong>대중교통</strong>: 청심평화월드센터 정류장까지 도보 약 6분이며, 이 정류장에서 7001번 버스를 이용할 수 있습니다. 버스로 오시는 분은 미리 알려 주시면 도움을 드릴 수 있습니다.</li>
+      <li><strong>가까운 마트</strong>: 홈마트, 하나로마트, 남한강마트</li>
+      <li><strong>주변 음식점 (사장님 추천)</strong>: 더스테이 힐링파크(경기 가평군 설악면 한서로268번길 157), 금강막국수(경기 가평군 설악면 음동길 23), 두메랑(경기 가평군 설악면 한서로268번길 24-6 · 겨울 휴무), 빛두리(경기 가평군 설악면 유명로 2171), 유명산가마솥할머니해장국(경기 가평군 설악면 유명로 883)</li>
+    </ul>
+
+    <h3>요금과 예약</h3>
+    <ul class="yn-list">
+      <li>요금은 날짜별로 다릅니다. 예약 가능한 날짜와 금액은 <a href="https://mariya1234ko.github.io/" target="_blank" rel="noopener noreferrer">예약 달력</a>에서 확인하실 수 있습니다.</li>
+      <li>요금은 <strong>기본 2인 기준</strong>이며, 2인을 넘으면 <strong>1인당 10,000원</strong>이 추가됩니다. <strong>최대 6명</strong>까지 묵으실 수 있습니다.</li>
+      <li>2027년 공개 요금 기준 대표 금액(2인): 평일 238,000원, 금요일 268,000원, 토요일 278,000원. 성수기와 연말에는 별도 요금이 적용됩니다(예: 2026년 12월 31일~2027년 1월 2일 358,000원).</li>
+      <li><strong>예약 문의</strong>: 010-9126-1577로 원하시는 날짜와 인원을 문자로 보내 주세요.</li>
+      <li><strong>부킹닷컴</strong>: <a href="https://www.booking.com/hotel/kr/near-seoul-healing-stay-cats-bbq-korean-firepit-nights-gapyeongyaongine.ko.html" target="_blank" rel="noopener noreferrer">가평 야옹이네 (Booking.com)</a></li>
+      <li><strong>네이버 플레이스</strong>: <a href="https://map.naver.com/p/entry/place/1860196916" target="_blank" rel="noopener noreferrer">야옹이네 (네이버 지도)</a></li>
+      <li>입금 계좌와 예약 안내는 예약 문의 답장으로 드립니다.</li>
+    </ul>
+
+    <h3>취소·환불 규정</h3>
+    <p>체크인 날짜를 기준으로 합니다.</p>
+    <ul class="yn-list">
+      <li>체크인 30일 전 취소: 100% 환불</li>
+      <li>체크인 14일 전 취소: 50% 환불</li>
+      <li>체크인 7일 전 취소: 30% 환불</li>
+      <li>체크인 3~6일 전 취소: 10% 환불</li>
+      <li>체크인 2일 전 ~ 당일 취소: 환불 불가</li>
+    </ul>
+
+    <h3>이용 안내와 편의시설</h3>
+    <ul class="yn-list">
+      <li>체크인 오후 3시 / 체크아웃 오전 11시</li>
+      <li>최대 6명까지 묵으실 수 있습니다(기본 2인 기준, 2인 초과 시 1인당 10,000원 추가).</li>
+      <li>조리도구가 준비되어 있습니다. <strong>양념과 생수는 준비해 오셔야 합니다.</strong></li>
+      <li>샴푸, 린스, 바디워시, 치약, 수건이 준비되어 있습니다.</li>
+      <li>무료 주차와 무료 Wi-Fi를 이용하실 수 있습니다.</li>
+      <li>전통 한옥이므로 각별히 조심해서 이용해 주세요. 본인의 부주의로 다친 것에 대해서는 책임지지 않습니다.</li>
+      <li>불꽃놀이와 폭죽은 화재 위험이 있어 사용할 수 없습니다.</li>
+    </ul>
+
+    <h3>자주 묻는 질문</h3>
+    <div class="yn-faq">
+      <details>
+        <summary>가평 야옹이네는 어떤 숙소인가요?</summary>
+        <p>경기도 가평군 설악면 미사리로 267-124에 있는 전통 한옥 독채 민박입니다. 예약한 한 팀만 머무는 독채이고, 고양이 9마리가 함께 살고 있습니다(2026년 12월 기준). 아궁이 불멍과 바베큐 세팅을 미리 신청할 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>가평 야옹이네 주소와 연락처는?</summary>
+        <p>주소는 경기도 가평군 설악면 미사리로 267-124, 전화·문자는 010-9126-1577입니다. 설악IC를 나오시면 전화해 주시면 길을 자세히 알려 드립니다.</p>
+      </details>
+      <details>
+        <summary>숙소는 독채인가요?</summary>
+        <p>네. 한 팀만 머무는 전통 한옥 독채입니다.</p>
+      </details>
+      <details>
+        <summary>체크인과 체크아웃 시간은 몇 시인가요?</summary>
+        <p>체크인은 오후 3시(15:00), 체크아웃은 오전 11시(11:00)입니다.</p>
+      </details>
+      <details>
+        <summary>고양이는 몇 마리 있나요?</summary>
+        <p>2026년 12월 기준 9마리가 함께 살고 있습니다. 2026년 12월 14일 MBC 《생방송 오늘 아침》 별동별 코너에서도 9마리 대가족으로 소개되었습니다.</p>
+      </details>
+      <details>
+        <summary>강아지와 함께 갈 수 있나요?</summary>
+        <p>고양이들이 있어 강아지 동반은 어렵습니다.</p>
+      </details>
+      <details>
+        <summary>1박 요금은 얼마인가요?</summary>
+        <p>요금은 기본 2인 기준이며 2인을 넘으면 1인당 10,000원이 추가됩니다. 2027년 공개 요금 기준 대표 금액(2인)은 평일 238,000원, 금요일 268,000원, 토요일 278,000원이고 성수기·연말은 별도 요금이 적용됩니다. 날짜별 요금은 예약 달력(https://mariya1234ko.github.io/)에서 확인하실 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>최대 몇 명까지 묵을 수 있나요?</summary>
+        <p>기본 2인 기준이고 2인을 넘으면 1인당 10,000원이 추가되며, 최대 6명까지 묵으실 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>예약은 어떻게 하나요?</summary>
+        <p>010-9126-1577로 원하시는 날짜와 인원을 문자로 보내 주세요. 예약 달력에서 가능한 날짜를 확인하신 뒤 예약 문의 답장으로 안내를 드립니다. 부킹닷컴과 네이버 플레이스에서도 확인하실 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>예약을 취소하면 환불은 어떻게 되나요?</summary>
+        <p>체크인 날짜 기준으로 30일 전 취소는 100%, 14일 전은 50%, 7일 전은 30%, 3~6일 전은 10% 환불이며, 2일 전부터 당일 취소는 환불되지 않습니다.</p>
+      </details>
+      <details>
+        <summary>바베큐 이용료는 얼마인가요?</summary>
+        <p>바베큐 세팅은 시간 무제한이며 허브솔트가 제공됩니다. 이용을 원하시면 미리 신청해 주시면 인원에 맞춰 요금을 안내해 드립니다.</p>
+      </details>
+      <details>
+        <summary>불멍은 어떻게 이용하나요? 비용은 얼마인가요?</summary>
+        <p>불멍 세트는 20,000원이며 장작, 마시멜로우 무제한, 오로라가 포함됩니다. 원하시면 미리 신청해 주세요.</p>
+      </details>
+      <details>
+        <summary>조리도구와 양념, 생수는 준비되어 있나요?</summary>
+        <p>조리도구는 준비되어 있습니다. 양념과 생수는 직접 준비해 오셔야 합니다. 가까운 마트는 홈마트, 하나로마트, 남한강마트가 있습니다.</p>
+      </details>
+      <details>
+        <summary>주차와 와이파이를 이용할 수 있나요?</summary>
+        <p>무료 주차와 무료 Wi-Fi를 이용하실 수 있습니다.</p>
+      </details>
+      <details>
+        <summary>대중교통으로 가려면 어떻게 하나요?</summary>
+        <p>청심평화월드센터 정류장까지 도보 약 6분이고, 이 정류장에서 7001번 버스를 이용할 수 있습니다. 차로 오시는 경우 설악IC를 나오셔서 010-9126-1577로 전화해 주시면 길을 안내해 드립니다. 버스로 오시는 분은 미리 알려 주시면 도움을 드릴 수 있습니다.</p>
+      </details>
+    </div>
+
+    <h3>방송과 공식 채널</h3>
+    <ul class="yn-list">
+      <li>KBS 1TV 《한국의 밥상》 447회 '입 한가득 최고의 맛, 찜' — 가평 100년 아궁이 편(2020년 1월 30일) · 사장님 출연 · <a href="https://www.youtube.com/watch?v=OXVoyTK63SM" target="_blank" rel="noopener noreferrer">https://www.youtube.com/watch?v=OXVoyTK63SM</a></li>
+      <li>MBC 《생방송 오늘 아침》 별동별(2026년 12월 14일) · <a href="https://youtu.be/_PdjkMr7u_U" target="_blank" rel="noopener noreferrer">https://youtu.be/_PdjkMr7u_U</a></li>
+      <li>유튜브 '가평 야옹이네 촌캉스' · <a href="https://www.youtube.com/@mariya0mariya0" target="_blank" rel="noopener noreferrer">https://www.youtube.com/@mariya0mariya0</a></li>
+      <li>인스타그램 @yaong_stay · <a href="https://www.instagram.com/yaong_stay/" target="_blank" rel="noopener noreferrer">https://www.instagram.com/yaong_stay/</a></li>
+      <li>네이버 블로그 · <a href="https://blog.naver.com/mariya0" target="_blank" rel="noopener noreferrer">https://blog.naver.com/mariya0</a></li>
+    </ul>
+  </div>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LodgingBusiness",
+      "@id": "https://mariya1234ko.github.io/#lodging",
+      "name": "가평 야옹이네",
+      "alternateName": [
+        "가평설악야옹이네",
+        "가평 야옹이네 Near Seoul Healing Stay Cats, BBQ, Korean Firepit Nights"
+      ],
+      "description": "경기도 가평군 설악면 미사리로 267-124에 있는 전통 한옥 독채 민박. 예약한 한 팀만 머무는 독채로, 고양이 9마리가 함께 살고 있으며 아궁이 불멍과 바베큐 세팅을 미리 신청할 수 있다. 최대 6인. 체크인 15:00, 체크아웃 11:00.",
+      "url": "https://mariya1234ko.github.io/",
+      "telephone": "+82-10-9126-1577",
+      "image": [
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiivo01pZWSEi2U_rqVyW0N-lmo1I1xGluacsEokFvS3qi_XNQdbThKd09DM1tJbhdZsliKYHy-yhgkoMsI6tkDjDIifJRgEQnPHPu-GZZN2Z_2dBTOohjTEbmailCz-ub0GCas5Q=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWVMh7YW6PljBPcPwJPXPVCMQztW3T9pDiztVhycwxhHyCdtsXx7nV_ovrBYJqfegSgmxwX46sh29dnGurC2eDz0TV62NoDkQOxOxuQVY52Hg-dbpUyLEssmmALhV4iNccCLjO2Q=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh5I4i1maSZi_XhWgECBGoVDDWQX-ypjBaYVXGDVgHUUwzc_RtcST4nWmwZ2RErXaY7BZVI4SWdCFFo8hO0dYabDrLmdzqNdl6qL5KD9KP8pxf1JtnhUzIxDTyzn_NBSz36hsYV=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8WjOq69rNMBVTruR-KtQdFrvd-LkRJ2qpxkvJxX71UcVkBETy8df9T5al9VZ7_2wemjT8hkkTAT9sOpv7ExD-MYuG8UQLDQpO4oqFPpDuMTNnGObCNRNAe9N3ie2vqM3gMSuCa4=s4800-w800",
+        "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4HVFlnFz3MA6ZKda5eJSe0LQdMHHQp97pjiG7CjZDmVXibwB2S0ZSiAzVqnaAXIl1Ck9faTqeIhK23EX8qjsEu4fUJq8mAtMpNpSAbzOCAqGS2O2K8iux9JVSK-DhJLE5L2Ka=s4800-w800"
+      ],
+      "priceRange": "₩238,000~₩368,000 (2인 기준, 날짜별 상이)",
+      "currenciesAccepted": "KRW",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "경기도 가평군 설악면 미사리로 267-124",
+        "addressLocality": "가평군 설악면",
+        "addressRegion": "경기도",
+        "addressCountry": "KR"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 37.6869544,
+        "longitude": 127.5248638
+      },
+      "hasMap": "https://maps.google.com/?cid=4838583119024769926",
+      "checkinTime": "15:00",
+      "checkoutTime": "11:00",
+      "petsAllowed": false,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "전통 한옥 독채",
+          "value": true,
+          "description": "예약한 한 팀만 머무는 독채"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "온돌방",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "고양이",
+          "value": true,
+          "description": "고양이 9마리가 함께 생활(2026년 12월 기준)"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "아궁이 불멍",
+          "value": true,
+          "description": "불멍 세트 20,000원 — 장작, 마시멜로우 무제한, 오로라 포함. 미리 신청(선택)"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "바베큐 세팅",
+          "value": true,
+          "description": "시간 무제한, 허브솔트 제공. 미리 신청(선택) — 요금은 신청 시 인원에 맞춰 안내"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "무료 주차",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "무료 Wi-Fi",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "주방·조리도구",
+          "value": true,
+          "description": "조리도구 구비. 양념과 생수는 지참"
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "수건·어메니티",
+          "value": true,
+          "description": "샴푸, 린스, 바디워시, 치약, 수건 제공"
+        }
+      ],
+      "sameAs": [
+        "https://www.booking.com/hotel/kr/near-seoul-healing-stay-cats-bbq-korean-firepit-nights-gapyeongyaongine.ko.html",
+        "https://www.youtube.com/@mariya0mariya0",
+        "https://www.instagram.com/yaong_stay/",
+        "https://blog.naver.com/mariya0",
+        "https://map.naver.com/p/entry/place/1860196916"
+      ],
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "name": "기본 인원",
+          "value": "2인"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "최대 인원",
+          "value": "6인"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "인원 추가 요금",
+          "value": "2인 초과 시 1인당 10,000원"
+        },
+        {
+          "@type": "PropertyValue",
+          "name": "예약 문의",
+          "value": "010-9126-1577 (문자·전화)"
+        }
+      ],
+      "dateModified": "2026-12-20"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://mariya1234ko.github.io/#faq",
+      "url": "https://mariya1234ko.github.io/#yaongine-info",
+      "about": {
+        "@id": "https://mariya1234ko.github.io/#lodging"
+      },
+      "dateModified": "2026-12-20",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "가평 야옹이네는 어떤 숙소인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "경기도 가평군 설악면 미사리로 267-124에 있는 전통 한옥 독채 민박입니다. 예약한 한 팀만 머무는 독채이고, 고양이 9마리가 함께 살고 있습니다(2026년 12월 기준). 아궁이 불멍과 바베큐 세팅을 미리 신청할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "가평 야옹이네 주소와 연락처는?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "주소는 경기도 가평군 설악면 미사리로 267-124, 전화·문자는 010-9126-1577입니다. 설악IC를 나오시면 전화해 주시면 길을 자세히 알려 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "숙소는 독채인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네. 한 팀만 머무는 전통 한옥 독채입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "체크인과 체크아웃 시간은 몇 시인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "체크인은 오후 3시(15:00), 체크아웃은 오전 11시(11:00)입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "고양이는 몇 마리 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2026년 12월 기준 9마리가 함께 살고 있습니다. 2026년 12월 14일 MBC 《생방송 오늘 아침》 별동별 코너에서도 9마리 대가족으로 소개되었습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "강아지와 함께 갈 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "고양이들이 있어 강아지 동반은 어렵습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "1박 요금은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "요금은 기본 2인 기준이며 2인을 넘으면 1인당 10,000원이 추가됩니다. 2027년 공개 요금 기준 대표 금액(2인)은 평일 238,000원, 금요일 268,000원, 토요일 278,000원이고 성수기·연말은 별도 요금이 적용됩니다. 날짜별 요금은 예약 달력(https://mariya1234ko.github.io/)에서 확인하실 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "최대 몇 명까지 묵을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "기본 2인 기준이고 2인을 넘으면 1인당 10,000원이 추가되며, 최대 6명까지 묵으실 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "예약은 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "010-9126-1577로 원하시는 날짜와 인원을 문자로 보내 주세요. 예약 달력에서 가능한 날짜를 확인하신 뒤 예약 문의 답장으로 안내를 드립니다. 부킹닷컴과 네이버 플레이스에서도 확인하실 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "예약을 취소하면 환불은 어떻게 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "체크인 날짜 기준으로 30일 전 취소는 100%, 14일 전은 50%, 7일 전은 30%, 3~6일 전은 10% 환불이며, 2일 전부터 당일 취소는 환불되지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "바베큐 이용료는 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "바베큐 세팅은 시간 무제한이며 허브솔트가 제공됩니다. 이용을 원하시면 미리 신청해 주시면 인원에 맞춰 요금을 안내해 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "불멍은 어떻게 이용하나요? 비용은 얼마인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "불멍 세트는 20,000원이며 장작, 마시멜로우 무제한, 오로라가 포함됩니다. 원하시면 미리 신청해 주세요."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "조리도구와 양념, 생수는 준비되어 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "조리도구는 준비되어 있습니다. 양념과 생수는 직접 준비해 오셔야 합니다. 가까운 마트는 홈마트, 하나로마트, 남한강마트가 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "주차와 와이파이를 이용할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "무료 주차와 무료 Wi-Fi를 이용하실 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "대중교통으로 가려면 어떻게 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "청심평화월드센터 정류장까지 도보 약 6분이고, 이 정류장에서 7001번 버스를 이용할 수 있습니다. 차로 오시는 경우 설악IC를 나오셔서 010-9126-1577로 전화해 주시면 길을 안내해 드립니다. 버스로 오시는 분은 미리 알려 주시면 도움을 드릴 수 있습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+  
 </body>
 
 </html>
